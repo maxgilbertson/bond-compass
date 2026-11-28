@@ -1,6 +1,6 @@
 {
  "weekEnding": "2026-11-27",
- "generated": "2026-11-28T11:29+00:00",
+ "generated": "2026-11-28T15:50+00:00",
  "headlineYields": [
   {
    "name": "United States",
@@ -370,7 +370,7 @@
  ],
  "bondVolatilityMOVE": {
   "level": 95,
-  "monthChange": 1
+  "monthChange": 2
  },
  "centralBankMovesThisWeek": [],
  "conditions": [
@@ -741,8 +741,8 @@
    "maturity": "10Y",
    "yield": 4.165,
    "weekChangeBp": -8.1,
-   "monthChangeBp": -30.9,
-   "yearChangeBp": 12.2,
+   "monthChangeBp": -27.9,
+   "yearChangeBp": 12.0,
    "realYield": 1.945,
    "yieldHedgedIntoPounds": 3.665,
    "score": 53,
