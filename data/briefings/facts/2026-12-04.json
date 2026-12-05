@@ -1,6 +1,6 @@
 {
  "weekEnding": "2026-12-04",
- "generated": "2026-12-05T14:24+00:00",
+ "generated": "2026-12-05T15:57+00:00",
  "headlineYields": [
   {
    "name": "United States",
@@ -220,7 +220,7 @@
    "maturity": "10Y",
    "yield": 34.86,
    "weekChangeBp": -11.0,
-   "monthChangeBp": 184.0,
+   "monthChangeBp": 186.0,
    "yearChangeBp": 618.0,
    "realYield": 16.38,
    "yieldHedgedIntoPounds": 2.86,
@@ -249,6 +249,23 @@
    "staleQuote": false
   },
   {
+   "name": "Greece",
+   "code": "GR",
+   "maturity": "10Y",
+   "yield": 4.084,
+   "weekChangeBp": -9.0,
+   "monthChangeBp": -4.9,
+   "yearChangeBp": 63.2,
+   "realYield": 1.664,
+   "yieldHedgedIntoPounds": 5.584,
+   "score": 53,
+   "signal": "Neutral",
+   "scoreChangeWeek": -2.7,
+   "rating": "BBB",
+   "debtPctGdp": 136,
+   "staleQuote": false
+  },
+  {
    "name": "Italy",
    "code": "IT",
    "maturity": "10Y",
@@ -263,23 +280,6 @@
    "scoreChangeWeek": 0.3,
    "rating": "BBB+",
    "debtPctGdp": 137.9,
-   "staleQuote": false
-  },
-  {
-   "name": "Portugal",
-   "code": "PT",
-   "maturity": "10Y",
-   "yield": 3.6353,
-   "weekChangeBp": -7.6,
-   "monthChangeBp": -6.6,
-   "yearChangeBp": 47.9,
-   "realYield": 1.435,
-   "yieldHedgedIntoPounds": 5.135,
-   "score": 51,
-   "signal": "Neutral",
-   "scoreChangeWeek": -0.5,
-   "rating": "A+",
-   "debtPctGdp": 85.1,
    "staleQuote": false
   }
  ],
@@ -369,7 +369,7 @@
  ],
  "bondVolatilityMOVE": {
   "level": 90,
-  "monthChange": -3
+  "monthChange": -7
  },
  "centralBankMovesThisWeek": [],
  "conditions": [
@@ -510,28 +510,11 @@
    "staleQuote": false
   },
   {
-   "name": "Singapore",
-   "code": "SG",
-   "maturity": "10Y",
-   "yield": 2.22,
-   "weekChangeBp": 4.0,
-   "monthChangeBp": 7.0,
-   "yearChangeBp": 8.0,
-   "realYield": 0.18,
-   "yieldHedgedIntoPounds": 4.17,
-   "score": 26,
-   "signal": "Underweight",
-   "scoreChangeWeek": 1.4,
-   "rating": "AAA",
-   "debtPctGdp": 166.4,
-   "staleQuote": false
-  },
-  {
    "name": "Thailand",
    "code": "TH",
    "maturity": "10Y",
    "yield": 1.896,
-   "weekChangeBp": -1.8,
+   "weekChangeBp": -1.3,
    "monthChangeBp": -10.6,
    "yearChangeBp": 14.9,
    "realYield": 0.156,
@@ -541,6 +524,23 @@
    "scoreChangeWeek": 0.0,
    "rating": "BBB+",
    "debtPctGdp": 67.2,
+   "staleQuote": false
+  },
+  {
+   "name": "Singapore",
+   "code": "SG",
+   "maturity": "10Y",
+   "yield": 2.22,
+   "weekChangeBp": 4.0,
+   "monthChangeBp": 7.0,
+   "yearChangeBp": 8.0,
+   "realYield": 0.18,
+   "yieldHedgedIntoPounds": 4.17,
+   "score": 27,
+   "signal": "Underweight",
+   "scoreChangeWeek": 2.0,
+   "rating": "AAA",
+   "debtPctGdp": 166.4,
    "staleQuote": false
   },
   {
@@ -787,79 +787,79 @@
  "practicePortfolios": {
   "started": "2026-10-05",
   "valuesGbp": {
-   "top": 10325.24,
-   "bottom": 9981.81,
-   "all": 10175.07,
-   "gilts": 10197.92,
+   "top": 10315.68,
+   "bottom": 9986.97,
+   "all": 10194.17,
+   "gilts": 10255.91,
    "cash": 10063.83
   },
   "startValueGbp": 10000,
   "topHoldings": [
    {
     "name": "France",
-    "sincePick": 0.010284834439078683
+    "sincePick": 0.0160569967685249
    },
    {
     "name": "New Zealand",
-    "sincePick": 0.002536030894739749
+    "sincePick": 0.0025362715010521786
    },
    {
     "name": "Philippines",
     "sincePick": 0.0009818761280055988
    },
    {
-    "name": "Indonesia",
-    "sincePick": 0.0003382855053941647
+    "name": "Chile",
+    "sincePick": 0.0004577223645312323
    },
    {
     "name": "Peru",
     "sincePick": 0.000182465753424621
    },
    {
+    "name": "Mexico",
+    "sincePick": 5.689621063154071e-05
+   },
+   {
     "name": "Poland",
     "sincePick": 0.0
    },
    {
-    "name": "Chile",
-    "sincePick": -6.566772532301535e-05
-   },
-   {
-    "name": "Mexico",
-    "sincePick": -0.0011022237385285294
+    "name": "Indonesia",
+    "sincePick": -0.008372154555503108
    }
   ],
   "bottomHoldings": [
    {
-    "name": "China",
-    "sincePick": 0.003462812356517242
+    "name": "Germany",
+    "sincePick": 0.008954464962745323
    },
    {
     "name": "Switzerland",
-    "sincePick": 0.002201437385459304
-   },
-   {
-    "name": "Germany",
-    "sincePick": 0.0013918688884844155
+    "sincePick": 0.003114573767608375
    },
    {
     "name": "Hungary",
-    "sincePick": 0.00016035520622659227
+    "sincePick": 0.0006196011747812147
+   },
+   {
+    "name": "China",
+    "sincePick": 0.0004827040186214937
+   },
+   {
+    "name": "Thailand",
+    "sincePick": -0.0008685663247083308
    },
    {
     "name": "Singapore",
     "sincePick": -0.0014446435619660525
    },
    {
-    "name": "Thailand",
-    "sincePick": -0.0019514420347477301
+    "name": "Japan",
+    "sincePick": -0.00788934600550173
    },
    {
     "name": "Brazil",
-    "sincePick": -0.005225084003112945
-   },
-   {
-    "name": "Japan",
-    "sincePick": -0.00846978501702289
+    "sincePick": -0.008707971032999917
    }
   ],
   "nextPicks": "2027-01-01"
