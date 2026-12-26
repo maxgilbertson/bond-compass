@@ -1,6 +1,6 @@
 {
  "weekEnding": "2026-12-25",
- "generated": "2026-12-26T08:45+00:00",
+ "generated": "2026-12-26T13:46+00:00",
  "headlineYields": [
   {
    "name": "United States",
@@ -237,7 +237,7 @@
    "maturity": "10Y",
    "yield": 7.5485,
    "weekChangeBp": -10.1,
-   "monthChangeBp": -7.9,
+   "monthChangeBp": -10.7,
    "yearChangeBp": null,
    "realYield": 4.288,
    "yieldHedgedIntoPounds": 6.049,
@@ -462,7 +462,7 @@
    "maturity": "10Y",
    "yield": 7.5485,
    "weekChangeBp": -10.1,
-   "monthChangeBp": -7.9,
+   "monthChangeBp": -10.7,
    "yearChangeBp": null,
    "realYield": 4.288,
    "yieldHedgedIntoPounds": 6.049,
@@ -706,7 +706,7 @@
    "maturity": "10Y",
    "yield": 7.5485,
    "weekChangeBp": -10.1,
-   "monthChangeBp": -7.9,
+   "monthChangeBp": -10.7,
    "yearChangeBp": null,
    "realYield": 4.288,
    "yieldHedgedIntoPounds": 6.049,
