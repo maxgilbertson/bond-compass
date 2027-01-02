@@ -1,6 +1,6 @@
 {
  "weekEnding": "2027-01-01",
- "generated": "2027-01-02T09:56+00:00",
+ "generated": "2027-01-02T14:05+00:00",
  "headlineYields": [
   {
    "name": "United States",
@@ -515,7 +515,7 @@
    "maturity": "10Y",
    "yield": 2.29,
    "weekChangeBp": 5.0,
-   "monthChangeBp": 6.0,
+   "monthChangeBp": 8.0,
    "yearChangeBp": 7.0,
    "realYield": 0.29,
    "yieldHedgedIntoPounds": 4.02,
