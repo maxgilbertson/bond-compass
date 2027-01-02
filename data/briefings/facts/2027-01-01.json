@@ -1,0 +1,869 @@
+{
+ "weekEnding": "2027-01-01",
+ "generated": "2027-01-02T09:56+00:00",
+ "headlineYields": [
+  {
+   "name": "United States",
+   "code": "US",
+   "maturity": "10Y",
+   "yield": 5.2,
+   "weekChangeBp": 17.2,
+   "monthChangeBp": 12.4,
+   "yearChangeBp": 101.0,
+   "realYield": 3.25,
+   "yieldHedgedIntoPounds": 5.075,
+   "score": 52,
+   "signal": "Neutral",
+   "scoreChangeWeek": 2.5,
+   "rating": "AA+",
+   "debtPctGdp": 128.7,
+   "staleQuote": false
+  },
+  {
+   "name": "United Kingdom",
+   "code": "GB",
+   "maturity": "10Y",
+   "yield": 5.1391,
+   "weekChangeBp": 10.7,
+   "monthChangeBp": -11.0,
+   "yearChangeBp": 59.8,
+   "realYield": 3.139,
+   "yieldHedgedIntoPounds": 5.139,
+   "score": 52,
+   "signal": "Neutral",
+   "scoreChangeWeek": 1.3,
+   "rating": "AA",
+   "debtPctGdp": 102.5,
+   "staleQuote": false
+  },
+  {
+   "name": "Germany",
+   "code": "DE",
+   "maturity": "10Y",
+   "yield": 3.2873,
+   "weekChangeBp": 2.5,
+   "monthChangeBp": -2.4,
+   "yearChangeBp": 38.9,
+   "realYield": 1.212,
+   "yieldHedgedIntoPounds": 4.787,
+   "score": 41,
+   "signal": "Neutral",
+   "scoreChangeWeek": -1.3,
+   "rating": "AAA",
+   "debtPctGdp": 66.9,
+   "staleQuote": false
+  },
+  {
+   "name": "France",
+   "code": "FR",
+   "maturity": "10Y",
+   "yield": 4.7277,
+   "weekChangeBp": 2.0,
+   "monthChangeBp": 12.3,
+   "yearChangeBp": 111.6,
+   "realYield": 2.853,
+   "yieldHedgedIntoPounds": 6.228,
+   "score": 57,
+   "signal": "Neutral",
+   "scoreChangeWeek": -1.5,
+   "rating": "A+",
+   "debtPctGdp": 120.4,
+   "staleQuote": false
+  },
+  {
+   "name": "Italy",
+   "code": "IT",
+   "maturity": "10Y",
+   "yield": 4.3676,
+   "weekChangeBp": 3.8,
+   "monthChangeBp": 4.9,
+   "yearChangeBp": 79.2,
+   "realYield": 2.293,
+   "yieldHedgedIntoPounds": 5.868,
+   "score": 53,
+   "signal": "Neutral",
+   "scoreChangeWeek": -0.7,
+   "rating": "BBB+",
+   "debtPctGdp": 137.6,
+   "staleQuote": false
+  },
+  {
+   "name": "Japan",
+   "code": "JP",
+   "maturity": "10Y",
+   "yield": 2.791,
+   "weekChangeBp": 6.8,
+   "monthChangeBp": 3.2,
+   "yearChangeBp": 72.6,
+   "realYield": 0.791,
+   "yieldHedgedIntoPounds": 5.541,
+   "score": 38,
+   "signal": "Underweight",
+   "scoreChangeWeek": -1.8,
+   "rating": "A+",
+   "debtPctGdp": 196.4,
+   "staleQuote": false
+  }
+ ],
+ "usCurve2s10sBp": 21.7,
+ "usCurve2s10sWeekChangeBp": 4.399999999999999,
+ "franceMinusGermany10yBp": 144,
+ "italyMinusGermany10yBp": 108,
+ "biggestYieldRisesWeek": [
+  {
+   "name": "Hong Kong",
+   "code": "HK",
+   "maturity": "10Y",
+   "yield": 4.241,
+   "weekChangeBp": 22.3,
+   "monthChangeBp": 19.6,
+   "yearChangeBp": null,
+   "realYield": 2.016,
+   "yieldHedgedIntoPounds": 3.741,
+   "score": 49,
+   "signal": "Neutral",
+   "scoreChangeWeek": 1.3,
+   "rating": "AA+",
+   "debtPctGdp": 15.6,
+   "staleQuote": false
+  },
+  {
+   "name": "United States",
+   "code": "US",
+   "maturity": "10Y",
+   "yield": 5.2,
+   "weekChangeBp": 17.2,
+   "monthChangeBp": 12.4,
+   "yearChangeBp": 101.0,
+   "realYield": 3.25,
+   "yieldHedgedIntoPounds": 5.075,
+   "score": 52,
+   "signal": "Neutral",
+   "scoreChangeWeek": 2.5,
+   "rating": "AA+",
+   "debtPctGdp": 128.7,
+   "staleQuote": false
+  },
+  {
+   "name": "Turkey",
+   "code": "TR",
+   "maturity": "10Y",
+   "yield": 34.77,
+   "weekChangeBp": 15.0,
+   "monthChangeBp": 1.0,
+   "yearChangeBp": 765.0,
+   "realYield": 18.295,
+   "yieldHedgedIntoPounds": 2.77,
+   "score": 54,
+   "signal": "Neutral",
+   "scoreChangeWeek": -1.3,
+   "rating": "BB-",
+   "debtPctGdp": 22.6,
+   "staleQuote": false
+  },
+  {
+   "name": "Canada",
+   "code": "CA",
+   "maturity": "10Y",
+   "yield": 3.832,
+   "weekChangeBp": 12.9,
+   "monthChangeBp": -1.5,
+   "yearChangeBp": 36.0,
+   "realYield": 1.832,
+   "yieldHedgedIntoPounds": 5.082,
+   "score": 54,
+   "signal": "Neutral",
+   "scoreChangeWeek": 6.4,
+   "rating": "AAA",
+   "debtPctGdp": 113.4,
+   "staleQuote": false
+  },
+  {
+   "name": "South Africa",
+   "code": "ZA",
+   "maturity": "10Y",
+   "yield": 8.75,
+   "weekChangeBp": 12.5,
+   "monthChangeBp": 1.5,
+   "yearChangeBp": 51.0,
+   "realYield": 5.675,
+   "yieldHedgedIntoPounds": 5.5,
+   "score": 55,
+   "signal": "Neutral",
+   "scoreChangeWeek": 4.1,
+   "rating": "BB",
+   "debtPctGdp": 78.1,
+   "staleQuote": false
+  }
+ ],
+ "biggestYieldFallsWeek": [
+  {
+   "name": "Egypt",
+   "code": "EG",
+   "maturity": "1Y",
+   "yield": 26.369,
+   "weekChangeBp": -10.6,
+   "monthChangeBp": 4.4,
+   "yearChangeBp": 159.6,
+   "realYield": 17.469,
+   "yieldHedgedIntoPounds": 5.462,
+   "score": 52,
+   "signal": "Neutral",
+   "scoreChangeWeek": -0.3,
+   "rating": "B",
+   "debtPctGdp": 82.9,
+   "staleQuote": false
+  },
+  {
+   "name": "Chile",
+   "code": "CL",
+   "maturity": "10Y",
+   "yield": 6.09,
+   "weekChangeBp": -2.0,
+   "monthChangeBp": 2.0,
+   "yearChangeBp": 69.0,
+   "realYield": 3.09,
+   "yieldHedgedIntoPounds": 5.59,
+   "score": 65,
+   "signal": "Overweight",
+   "scoreChangeWeek": -6.5,
+   "rating": "A",
+   "debtPctGdp": 44.5,
+   "staleQuote": false
+  },
+  {
+   "name": "Brazil",
+   "code": "BR",
+   "maturity": "10Y",
+   "yield": 13.965,
+   "weekChangeBp": -0.8,
+   "monthChangeBp": -51.0,
+   "yearChangeBp": 10.7,
+   "realYield": 10.94,
+   "yieldHedgedIntoPounds": 4.215,
+   "score": 37,
+   "signal": "Underweight",
+   "scoreChangeWeek": -0.3,
+   "rating": "BB",
+   "debtPctGdp": 99.3,
+   "staleQuote": false
+  },
+  {
+   "name": "Nigeria",
+   "code": "NG",
+   "maturity": "10Y",
+   "yield": 16.527,
+   "weekChangeBp": -0.1,
+   "monthChangeBp": -6.9,
+   "yearChangeBp": -28.5,
+   "realYield": 5.202,
+   "yieldHedgedIntoPounds": null,
+   "score": 49,
+   "signal": "Neutral",
+   "scoreChangeWeek": 1.5,
+   "rating": "B-",
+   "debtPctGdp": 32.8,
+   "staleQuote": false
+  },
+  {
+   "name": "Indonesia",
+   "code": "ID",
+   "maturity": "10Y",
+   "yield": 8.132,
+   "weekChangeBp": 0.3,
+   "monthChangeBp": 34.6,
+   "yearChangeBp": 201.3,
+   "realYield": 5.632,
+   "yieldHedgedIntoPounds": 6.132,
+   "score": 70,
+   "signal": "Overweight",
+   "scoreChangeWeek": -0.8,
+   "rating": "BBB",
+   "debtPctGdp": 41.6,
+   "staleQuote": false
+  }
+ ],
+ "invertedCurves": [
+  "Norway"
+ ],
+ "credit": [
+  {
+   "label": "US investment grade",
+   "level": 96.0,
+   "unit": "bp",
+   "weekChangeBp": 0.0,
+   "monthChangeBp": 3.0,
+   "higherThanPctOfDaysSince": [
+    81,
+    2024
+   ]
+  },
+  {
+   "label": "US high yield",
+   "level": 356.0,
+   "unit": "bp",
+   "weekChangeBp": 3.0,
+   "monthChangeBp": 8.0,
+   "higherThanPctOfDaysSince": [
+    92,
+    2024
+   ]
+  },
+  {
+   "label": "Euro high yield",
+   "level": 351.0,
+   "unit": "bp",
+   "weekChangeBp": -1.0,
+   "monthChangeBp": 0.0,
+   "higherThanPctOfDaysSince": [
+    80,
+    2024
+   ]
+  },
+  {
+   "label": "EM corporates (all)",
+   "level": 194.0,
+   "unit": "bp",
+   "weekChangeBp": 2.0,
+   "monthChangeBp": 8.0,
+   "higherThanPctOfDaysSince": [
+    81,
+    2024
+   ]
+  }
+ ],
+ "inflation": [
+  {
+   "label": "10-year breakeven inflation",
+   "level": 2.2,
+   "unit": "%",
+   "weekChangeBp": 3.0,
+   "monthChangeBp": 7.0,
+   "higherThanPctOfDaysSince": [
+    47,
+    2016
+   ]
+  },
+  {
+   "label": "5-year, 5-year forward inflation",
+   "level": 2.18,
+   "unit": "%",
+   "weekChangeBp": 0.0,
+   "monthChangeBp": 7.0,
+   "higherThanPctOfDaysSince": [
+    47,
+    2016
+   ]
+  },
+  {
+   "label": "10-year TIPS real yield",
+   "level": 2.9,
+   "unit": "%",
+   "weekChangeBp": 3.0,
+   "monthChangeBp": -5.0,
+   "higherThanPctOfDaysSince": [
+    99,
+    2016
+   ]
+  }
+ ],
+ "bondVolatilityMOVE": {
+  "level": 100,
+  "monthChange": 11
+ },
+ "centralBankMovesThisWeek": [],
+ "conditions": [
+  {
+   "rule": "Yields steady",
+   "active": false,
+   "note": "The typical developed-market 10-year yield moved +2bp over the past month: no strong trend (the rule needs a 15bp move)."
+  },
+  {
+   "rule": "Curve shape",
+   "active": false,
+   "note": "The 10-year minus 2-year gap is little changed over the month (+4bp). 0 of 21 developed-market curves are inverted (2-year above 10-year)."
+  },
+  {
+   "rule": "Credit under stress",
+   "active": true,
+   "note": "US high-yield bonds pay 356bp more than Treasuries, wider than 92% of days in the past 3 years: investors are demanding more for default risk."
+  },
+  {
+   "rule": "Bond volatility",
+   "active": false,
+   "note": "The MOVE index (expected swings in US Treasury yields) is 100: normal (calm is 80 or below, stressed 120 or above)."
+  },
+  {
+   "rule": "Inflation expectations",
+   "active": false,
+   "note": "Markets expect US inflation to average 2.18% in the five years starting five years from now: close to normal (the Fed targets 2%; this gauge has usually sat at 2.0-2.6%)."
+  },
+  {
+   "rule": "Central banks tightening",
+   "active": true,
+   "note": "In the past 3 months 12 of the 26 central banks followed here raised interest rates and 2 cut them. Rate rises push short-term yields up most."
+  }
+ ],
+ "highestScores": [
+  {
+   "name": "Indonesia",
+   "code": "ID",
+   "maturity": "10Y",
+   "yield": 8.132,
+   "weekChangeBp": 0.3,
+   "monthChangeBp": 34.6,
+   "yearChangeBp": 201.3,
+   "realYield": 5.632,
+   "yieldHedgedIntoPounds": 6.132,
+   "score": 70,
+   "signal": "Overweight",
+   "scoreChangeWeek": -0.8,
+   "rating": "BBB",
+   "debtPctGdp": 41.6,
+   "staleQuote": false
+  },
+  {
+   "name": "Chile",
+   "code": "CL",
+   "maturity": "10Y",
+   "yield": 6.09,
+   "weekChangeBp": -2.0,
+   "monthChangeBp": 2.0,
+   "yearChangeBp": 69.0,
+   "realYield": 3.09,
+   "yieldHedgedIntoPounds": 5.59,
+   "score": 65,
+   "signal": "Overweight",
+   "scoreChangeWeek": -6.5,
+   "rating": "A",
+   "debtPctGdp": 44.5,
+   "staleQuote": false
+  },
+  {
+   "name": "Peru",
+   "code": "PE",
+   "maturity": "10Y",
+   "yield": 6.95771545827634,
+   "weekChangeBp": 12.4,
+   "monthChangeBp": -9.0,
+   "yearChangeBp": 116.2,
+   "realYield": 4.933,
+   "yieldHedgedIntoPounds": 6.458,
+   "score": 64,
+   "signal": "Overweight",
+   "scoreChangeWeek": 0.5,
+   "rating": "BBB-",
+   "debtPctGdp": 29,
+   "staleQuote": false
+  },
+  {
+   "name": "Philippines",
+   "code": "PH",
+   "maturity": "10Y",
+   "yield": 7.5234,
+   "weekChangeBp": -2.5,
+   "monthChangeBp": -17.7,
+   "yearChangeBp": null,
+   "realYield": 4.473,
+   "yieldHedgedIntoPounds": 6.023,
+   "score": 63,
+   "signal": "Overweight",
+   "scoreChangeWeek": 0.0,
+   "rating": "BBB+",
+   "debtPctGdp": 60.5,
+   "staleQuote": true
+  },
+  {
+   "name": "Mexico",
+   "code": "MX",
+   "maturity": "10Y",
+   "yield": 9.362,
+   "weekChangeBp": 7.7,
+   "monthChangeBp": 19.2,
+   "yearChangeBp": 45.2,
+   "realYield": 6.337,
+   "yieldHedgedIntoPounds": 7.112,
+   "score": 61,
+   "signal": "Overweight",
+   "scoreChangeWeek": -0.2,
+   "rating": "BBB",
+   "debtPctGdp": 62.9,
+   "staleQuote": false
+  }
+ ],
+ "lowestScores": [
+  {
+   "name": "China",
+   "code": "CN",
+   "maturity": "10Y",
+   "yield": 1.59,
+   "weekChangeBp": 4.7,
+   "monthChangeBp": 3.3,
+   "yearChangeBp": -27.2,
+   "realYield": -0.285,
+   "yieldHedgedIntoPounds": 2.59,
+   "score": 17,
+   "signal": "Avoid",
+   "scoreChangeWeek": 0.0,
+   "rating": "A+",
+   "debtPctGdp": 109.1,
+   "staleQuote": false
+  },
+  {
+   "name": "Singapore",
+   "code": "SG",
+   "maturity": "10Y",
+   "yield": 2.29,
+   "weekChangeBp": 5.0,
+   "monthChangeBp": 6.0,
+   "yearChangeBp": 7.0,
+   "realYield": 0.29,
+   "yieldHedgedIntoPounds": 4.02,
+   "score": 26,
+   "signal": "Underweight",
+   "scoreChangeWeek": 0.4,
+   "rating": "AAA",
+   "debtPctGdp": 167.1,
+   "staleQuote": false
+  },
+  {
+   "name": "Thailand",
+   "code": "TH",
+   "maturity": "10Y",
+   "yield": 2.027,
+   "weekChangeBp": 2.3,
+   "monthChangeBp": 12.2,
+   "yearChangeBp": 28.0,
+   "realYield": 0.277,
+   "yieldHedgedIntoPounds": 5.027,
+   "score": 26,
+   "signal": "Underweight",
+   "scoreChangeWeek": -1.2,
+   "rating": "BBB+",
+   "debtPctGdp": 68.5,
+   "staleQuote": false
+  },
+  {
+   "name": "Hungary",
+   "code": "HU",
+   "maturity": "10Y",
+   "yield": 5.459,
+   "weekChangeBp": 4.3,
+   "monthChangeBp": 2.4,
+   "yearChangeBp": -141.1,
+   "realYield": 2.459,
+   "yieldHedgedIntoPounds": 3.959,
+   "score": 27,
+   "signal": "Underweight",
+   "scoreChangeWeek": 0.2,
+   "rating": "BBB-",
+   "debtPctGdp": 81.4,
+   "staleQuote": false
+  },
+  {
+   "name": "Brazil",
+   "code": "BR",
+   "maturity": "10Y",
+   "yield": 13.965,
+   "weekChangeBp": -0.8,
+   "monthChangeBp": -51.0,
+   "yearChangeBp": 10.7,
+   "realYield": 10.94,
+   "yieldHedgedIntoPounds": 4.215,
+   "score": 37,
+   "signal": "Underweight",
+   "scoreChangeWeek": -0.3,
+   "rating": "BB",
+   "debtPctGdp": 99.3,
+   "staleQuote": false
+  }
+ ],
+ "biggestScoreRises": [
+  {
+   "name": "Canada",
+   "code": "CA",
+   "maturity": "10Y",
+   "yield": 3.832,
+   "weekChangeBp": 12.9,
+   "monthChangeBp": -1.5,
+   "yearChangeBp": 36.0,
+   "realYield": 1.832,
+   "yieldHedgedIntoPounds": 5.082,
+   "score": 54,
+   "signal": "Neutral",
+   "scoreChangeWeek": 6.4,
+   "rating": "AAA",
+   "debtPctGdp": 113.4,
+   "staleQuote": false
+  },
+  {
+   "name": "South Africa",
+   "code": "ZA",
+   "maturity": "10Y",
+   "yield": 8.75,
+   "weekChangeBp": 12.5,
+   "monthChangeBp": 1.5,
+   "yearChangeBp": 51.0,
+   "realYield": 5.675,
+   "yieldHedgedIntoPounds": 5.5,
+   "score": 55,
+   "signal": "Neutral",
+   "scoreChangeWeek": 4.1,
+   "rating": "BB",
+   "debtPctGdp": 78.1,
+   "staleQuote": false
+  },
+  {
+   "name": "Ireland",
+   "code": "IE",
+   "maturity": "10Y",
+   "yield": 3.4386,
+   "weekChangeBp": 4.1,
+   "monthChangeBp": 3.0,
+   "yearChangeBp": 36.9,
+   "realYield": 1.464,
+   "yieldHedgedIntoPounds": 4.939,
+   "score": 60,
+   "signal": "Neutral",
+   "scoreChangeWeek": 3.1,
+   "rating": "AA+",
+   "debtPctGdp": 30.8,
+   "staleQuote": false
+  },
+  {
+   "name": "Sweden",
+   "code": "SE",
+   "maturity": "10Y",
+   "yield": 3.04,
+   "weekChangeBp": 5.2,
+   "monthChangeBp": 0.5,
+   "yearChangeBp": 23.0,
+   "realYield": 0.865,
+   "yieldHedgedIntoPounds": 5.04,
+   "score": 54,
+   "signal": "Neutral",
+   "scoreChangeWeek": 2.6,
+   "rating": "AAA",
+   "debtPctGdp": 35.5,
+   "staleQuote": false
+  },
+  {
+   "name": "United States",
+   "code": "US",
+   "maturity": "10Y",
+   "yield": 5.2,
+   "weekChangeBp": 17.2,
+   "monthChangeBp": 12.4,
+   "yearChangeBp": 101.0,
+   "realYield": 3.25,
+   "yieldHedgedIntoPounds": 5.075,
+   "score": 52,
+   "signal": "Neutral",
+   "scoreChangeWeek": 2.5,
+   "rating": "AA+",
+   "debtPctGdp": 128.7,
+   "staleQuote": false
+  }
+ ],
+ "biggestScoreFalls": [
+  {
+   "name": "Chile",
+   "code": "CL",
+   "maturity": "10Y",
+   "yield": 6.09,
+   "weekChangeBp": -2.0,
+   "monthChangeBp": 2.0,
+   "yearChangeBp": 69.0,
+   "realYield": 3.09,
+   "yieldHedgedIntoPounds": 5.59,
+   "score": 65,
+   "signal": "Overweight",
+   "scoreChangeWeek": -6.5,
+   "rating": "A",
+   "debtPctGdp": 44.5,
+   "staleQuote": false
+  },
+  {
+   "name": "Finland",
+   "code": "FI",
+   "maturity": "10Y",
+   "yield": 3.668,
+   "weekChangeBp": 1.6,
+   "monthChangeBp": -1.4,
+   "yearChangeBp": 45.8,
+   "realYield": 1.718,
+   "yieldHedgedIntoPounds": 5.168,
+   "score": 46,
+   "signal": "Neutral",
+   "scoreChangeWeek": -3.8,
+   "rating": "AA+",
+   "debtPctGdp": 92.1,
+   "staleQuote": false
+  },
+  {
+   "name": "Malaysia",
+   "code": "MY",
+   "maturity": "10Y",
+   "yield": 4.0,
+   "weekChangeBp": 0.0,
+   "monthChangeBp": 0.0,
+   "yearChangeBp": 51.0,
+   "realYield": 2.0,
+   "yieldHedgedIntoPounds": 5.25,
+   "score": 45,
+   "signal": "Neutral",
+   "scoreChangeWeek": -2.9,
+   "rating": "A-",
+   "debtPctGdp": 68.8,
+   "staleQuote": true
+  },
+  {
+   "name": "Poland",
+   "code": "PL",
+   "maturity": "10Y",
+   "yield": 6.26,
+   "weekChangeBp": 0.0,
+   "monthChangeBp": 0.0,
+   "yearChangeBp": 98.0,
+   "realYield": 3.36,
+   "yieldHedgedIntoPounds": 6.51,
+   "score": 59,
+   "signal": "Neutral",
+   "scoreChangeWeek": -1.9,
+   "rating": "A-",
+   "debtPctGdp": 70.7,
+   "staleQuote": true
+  },
+  {
+   "name": "Netherlands",
+   "code": "NL",
+   "maturity": "10Y",
+   "yield": 3.4041,
+   "weekChangeBp": 2.7,
+   "monthChangeBp": 0.1,
+   "yearChangeBp": 39.2,
+   "realYield": 1.254,
+   "yieldHedgedIntoPounds": 4.904,
+   "score": 49,
+   "signal": "Neutral",
+   "scoreChangeWeek": -1.9,
+   "rating": "AAA",
+   "debtPctGdp": 45.7,
+   "staleQuote": false
+  }
+ ],
+ "signalChangesThisWeek": [
+  {
+   "name": "Ireland",
+   "from": "Neutral",
+   "to": "Overweight",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "Ireland",
+   "from": "Overweight",
+   "to": "Neutral",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "Poland",
+   "from": "Overweight",
+   "to": "Neutral",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "Japan",
+   "from": "Neutral",
+   "to": "Underweight",
+   "date": "2027-01-01"
+  }
+ ],
+ "practicePortfolios": {
+  "started": "2026-10-05",
+  "valuesGbp": {
+   "top": 10345.43,
+   "bottom": 10018.32,
+   "all": 10208.58,
+   "gilts": 10324.62,
+   "cash": 10094.76
+  },
+  "startValueGbp": 10000,
+  "topHoldings": [
+   {
+    "name": "Indonesia",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Chile",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Philippines",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Peru",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Mexico",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Poland",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Ireland",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Belgium",
+    "sincePick": 0.0
+   }
+  ],
+  "bottomHoldings": [
+   {
+    "name": "South Korea",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Germany",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Japan",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Brazil",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Hungary",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Thailand",
+    "sincePick": 0.0
+   },
+   {
+    "name": "Singapore",
+    "sincePick": 0.0
+   },
+   {
+    "name": "China",
+    "sincePick": 0.0
+   }
+  ],
+  "nextPicks": "2027-02-01"
+ },
+ "scoreTestOnThePast": {
+  "months": 119,
+  "topVsAveragePerYear": 0.033698443110816365,
+  "bottomVsAveragePerYear": -0.020383023811372615,
+  "reliabilityT": 2.6228435714301503,
+  "developedOnlyTopVsAveragePerYear": 0.02388185660954365
+ },
+ "nextWeek": []
+}
